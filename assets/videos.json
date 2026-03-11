@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Perro y cascada",
+        "gallery": [
+            "assets/perro/1.png",
+            "assets/perro/2.png",
+            "assets/perro/3.png"
+        ],
+        "videopath": "assets/perro/perro.mp4",
+        "description": "Captura cinematográfica de un perro disfrutando de una cascada."
+    },
+    {
+        "title": "Casa",
+        "gallery": [
+            "assets/casa/1.png",
+            "assets/casa/2.png",
+            "assets/casa/3.png"
+        ],
+        "videopath": "assets/casa/casa.mp4",
+        "description": "Captura cinematográfica de una casa a orillas de un lago."
+    },
+    {
+        "title": "Playa",
+        "gallery": [
+            "assets/playa/1.png",
+            "assets/playa/2.png",
+            "assets/playa/3.png"
+        ],
+        "videopath": "assets/playa/playa.mp4",
+        "description": "Video de una playa desde las alturas con un atardecer espectacular."
+    },
+    {
+        "title": "Pirámide",
+        "gallery": [
+            "assets/piramide/1.png",
+            "assets/piramide/2.png",
+            "assets/piramide/3.png"
+        ],
+        "videopath": "assets/piramide/piramide.mp4",
+        "description": "Video de una pirámide en el desierto con un camelido."
+    }
+]
